@@ -61,9 +61,9 @@
     "test:watch": "vitest"
   },
   "devDependencies": {
-    "@apidevtools/json-schema-ref-parser": "^15.3.5",
+    "@apidevtools/json-schema-ref-parser": "^16.1.1",
     "@types/node": "^25.5.2",
-    "vitest": "^4.1.2"
+    "vitest": "^5.1.2"
   },
   "publishConfig": {
     "access": "public"

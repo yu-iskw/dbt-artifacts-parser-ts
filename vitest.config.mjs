@@ -18,6 +18,7 @@ export default defineConfig({
     },
   },
   test: {
+    projects: ["packages/dbt-artifacts-parser"],
     include: ["packages/**/*.test.ts"],
     exclude: [".trunk/**", "node_modules/**"],
     pool: "threads",
