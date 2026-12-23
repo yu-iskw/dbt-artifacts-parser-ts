@@ -23,6 +23,9 @@ lib-cov
 coverage
 *.lcov
 
+# Vitest 5 artifact directory
+.vitest/
+
 # nyc test coverage
 .nyc_output
 
